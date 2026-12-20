@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NZNativeBirds"
+        parent="Theme.AppCompat.Light.NoActionBar">
+
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#356B45</item>
+        <item name="android:statusBarColor">#23452C</item>
+        <item name="android:navigationBarColor">#23452C</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#F5F8F2</item>
+
+    </style>
+</resources>

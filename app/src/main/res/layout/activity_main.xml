@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Native Birds of NZ"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#23452C"
+            android:gravity="center"
+            android:paddingTop="32dp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Discover the beautiful birds of Aotearoa"
+            android:textSize="16sp"
+            android:textColor="#607564"
+            android:gravity="center"
+            android:paddingBottom="28dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Explore our native birds"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#23452C"
+            android:paddingBottom="8dp" />
+
+        <!-- Kiwi -->
+        <LinearLayout
+            android:id="@+id/btnKiwi"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="#FFFFFF"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:src="@drawable/kiwi_icon"
+                android:scaleType="centerCrop"
+                android:contentDescription="Kiwi" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="Kiwi"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#23452C" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="32sp"
+                android:textColor="#607564" />
+        </LinearLayout>
+
+        <!-- Tui -->
+        <LinearLayout
+            android:id="@+id/btnTui"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="#FFFFFF"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:src="@drawable/tui_icon"
+                android:scaleType="centerCrop"
+                android:contentDescription="Tui" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="Tūī"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#23452C" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="32sp"
+                android:textColor="#607564" />
+        </LinearLayout>
+
+        <!-- Kaka -->
+        <LinearLayout
+            android:id="@+id/btnKaka"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="#FFFFFF"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:src="@drawable/kaka_icon"
+                android:scaleType="centerCrop"
+                android:contentDescription="Kaka" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="Kākā"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#23452C" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="32sp"
+                android:textColor="#607564" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Learn about each bird's appearance, habitat and conservation."
+            android:textSize="14sp"
+            android:textColor="#607564"
+            android:gravity="center"
+            android:paddingTop="28dp"
+            android:paddingBottom="16dp" />
+
+    </LinearLayout>
+</ScrollView>
